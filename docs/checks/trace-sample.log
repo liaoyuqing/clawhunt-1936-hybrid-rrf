@@ -1,0 +1,9 @@
+params={'retrieve_top_n': 50, 'rrf_k': 60, 'hnsw_ef_search': 100, 'final_k': 20, 'embed_dim': 1024, 'statement_timeout_ms': 15000, 'keyword_query_mode': 'or', 'sources': {'RETRIEVE_TOP_N': 'default', 'RRF_K': 'default', 'HNSW_EF_SEARCH': 'default', 'FINAL_K': 'default', 'EMBED_DIM': 'default', 'KB_STATEMENT_TIMEOUT_MS': 'default', 'KEYWORD_QUERY_MODE': 'default'}}
+keyword_hits=50
+vector_hits=50
+fused_candidates=66
+merged_candidates=28
+returned=20
+order=keyword_topn -> vector_topn -> rrf -> merge_adjacent -> truncate
+filters=kb_document.status=active, kb_document.deleted_at IS NULL, kb_chunk.is_active, scope org/site/allow-list
+elapsed_ms=13.885

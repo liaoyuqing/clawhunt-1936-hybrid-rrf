@@ -1,0 +1,14 @@
+AC1 keyword-only and vector-only both survive fusion
+generated_at=2026-11-29T12:30:00+0800
+AC编号 | 状态项 | 期望值 | 实测值 | 证据文件
+AC1 | keyword_only_fixture_in_top20 | True | True | ac1-both-paths.log
+AC1 | vector_only_fixture_in_top20 | True | True | ac1-both-paths.log
+AC1 | keyword_only_keyword_rank_is_set | True | True | ac1-both-paths.log
+AC1 | keyword_only_vector_rank_is_null | None | None | ac1-both-paths.log
+AC1 | vector_only_vector_rank_is_set | True | True | ac1-both-paths.log
+AC1 | vector_only_keyword_rank_is_null | None | None | ac1-both-paths.log
+AC1 | returned_candidates | 20 | 20 | ac1-both-paths.log
+AC1 | returned_rows_from_both_paths_at_least | True | True | ac1-both-paths.log
+AC1 | keyword_hits | 50 | 50 | ac1-both-paths.log
+AC1 | vector_hits | 50 | 50 | ac1-both-paths.log
+RESULT=PASS

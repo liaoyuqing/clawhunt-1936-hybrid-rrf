@@ -1,0 +1,22 @@
+top20 for query 门岗凭条核验
+ 1 chunk-partial-0 kw=2 vec=3 rrf=0.032002048131 pages=1-1
+ 2 chunk-partial-2,chunk-partial-3 kw=3 vec=2 rrf=0.031754032258 pages=3-4
+ 3 chunk-ledger-01-0,chunk-ledger-01-1,chunk-ledger-01-2 kw=5 vec=5 rrf=0.030536130536 pages=1-2
+ 4 chunk-ledger-02-0,chunk-ledger-02-1,chunk-ledger-02-2 kw=8 vec=6 rrf=0.029644268775 pages=1-2
+ 5 chunk-ledger-03-0,chunk-ledger-03-1,chunk-ledger-03-2 kw=11 vec=7 rrf=0.028814262023 pages=1-2
+ 6 chunk-ledger-04-0,chunk-ledger-04-1,chunk-ledger-04-2 kw=14 vec=8 rrf=0.028039215686 pages=1-2
+ 7 chunk-ledger-05-0,chunk-ledger-05-1,chunk-ledger-05-2 kw=17 vec=9 rrf=0.027313266444 pages=1-2
+ 8 chunk-ledger-06-0,chunk-ledger-06-1,chunk-ledger-06-2 kw=20 vec=10 rrf=0.026631393298 pages=1-2
+ 9 chunk-ledger-07-0,chunk-ledger-07-1,chunk-ledger-07-2 kw=23 vec=11 rrf=0.025989268947 pages=1-2
+10 chunk-ledger-08-0,chunk-ledger-08-1,chunk-ledger-08-2 kw=26 vec=12 rrf=0.025383141762 pages=1-2
+11 chunk-ledger-09-0,chunk-ledger-09-1,chunk-ledger-09-2 kw=29 vec=13 rrf=0.024809741248 pages=1-2
+12 chunk-ledger-10-0,chunk-ledger-10-1,chunk-ledger-10-2 kw=32 vec=14 rrf=0.024266201686 pages=1-2
+13 chunk-ledger-11-0,chunk-ledger-11-1,chunk-ledger-11-2 kw=35 vec=15 rrf=0.023750000000 pages=1-2
+14 chunk-ledger-12-0,chunk-ledger-12-1,chunk-ledger-12-2 kw=38 vec=16 rrf=0.023258904838 pages=1-2
+15 chunk-ledger-13-0,chunk-ledger-13-1,chunk-ledger-13-2 kw=41 vec=17 rrf=0.022790934556 pages=1-2
+16 chunk-ledger-14-0,chunk-ledger-14-1,chunk-ledger-14-2 kw=44 vec=18 rrf=0.022344322344 pages=1-2
+17 chunk-ledger-15-0,chunk-ledger-15-1,chunk-ledger-15-2 kw=47 vec=19 rrf=0.021917487107 pages=1-2
+18 chunk-ledger-16-0,chunk-ledger-16-1 kw=50 vec=20 rrf=0.018706293706 pages=1-1
+19 chunk-kw-only kw=1 vec=None rrf=0.016393442623 pages=1-1
+20 chunk-vec-only kw=None vec=1 rrf=0.016393442623 pages=1-1
+trace={'query': '门岗凭条核验', 'k': 20, 'scope': {'org_id': 'org-demo-01', 'site_id': 'site-demo-01', 'document_id_count': None, 'restricted': False}, 'params': {'retrieve_top_n': 50, 'rrf_k': 60, 'hnsw_ef_search': 100, 'final_k': 20, 'embed_dim': 1024, 'statement_timeout_ms': 15000, 'keyword_query_mode': 'or', 'sources': {'RETRIEVE_TOP_N': 'default', 'RRF_K': 'default', 'HNSW_EF_SEARCH': 'default', 'FINAL_K': 'default', 'EMBED_DIM': 'default', 'KB_STATEMENT_TIMEOUT_MS': 'default', 'KEYWORD_QUERY_MODE': 'default'}}, 'keyword_hits': 50, 'vector_hits': 50, 'fused_candidates': 66, 'merged_candidates': 28, 'returned': 20, 'path_mix_after_cut': {'both': 18, 'keyword_only': 1, 'vector_only': 1, 'total': 20}, 'filters': 'kb_document.status=active, kb_document.deleted_at IS NULL, kb_chunk.is_active, scope org/site/allow-list', 'order': 'keyword_topn -> vector_topn -> rrf -> merge_adjacent -> truncate', 'elapsed_ms': 13.885}

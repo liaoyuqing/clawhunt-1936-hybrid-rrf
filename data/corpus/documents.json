@@ -1,0 +1,324 @@
+[
+  {
+    "id": "doc-bg-01",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "作业指导书 第01 册"
+  },
+  {
+    "id": "doc-bg-02",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "作业指导书 第02 册"
+  },
+  {
+    "id": "doc-bg-03",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "作业指导书 第03 册"
+  },
+  {
+    "id": "doc-bg-04",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "作业指导书 第04 册"
+  },
+  {
+    "id": "doc-bg-05",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "作业指导书 第05 册"
+  },
+  {
+    "id": "doc-bg-06",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "作业指导书 第06 册"
+  },
+  {
+    "id": "doc-bg-07",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "作业指导书 第07 册"
+  },
+  {
+    "id": "doc-bg-08",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "作业指导书 第08 册"
+  },
+  {
+    "id": "doc-bg-09",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "作业指导书 第09 册"
+  },
+  {
+    "id": "doc-bg-10",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "作业指导书 第10 册"
+  },
+  {
+    "id": "doc-bg-11",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "作业指导书 第11 册"
+  },
+  {
+    "id": "doc-bg-12",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "作业指导书 第12 册"
+  },
+  {
+    "id": "doc-bg-13",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "作业指导书 第13 册"
+  },
+  {
+    "id": "doc-bg-14",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "作业指导书 第14 册"
+  },
+  {
+    "id": "doc-ledger-01",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "门岗存根台账 第01册"
+  },
+  {
+    "id": "doc-ledger-02",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "门岗存根台账 第02册"
+  },
+  {
+    "id": "doc-ledger-03",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "门岗存根台账 第03册"
+  },
+  {
+    "id": "doc-ledger-04",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "门岗存根台账 第04册"
+  },
+  {
+    "id": "doc-ledger-05",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "门岗存根台账 第05册"
+  },
+  {
+    "id": "doc-ledger-06",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "门岗存根台账 第06册"
+  },
+  {
+    "id": "doc-ledger-07",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "门岗存根台账 第07册"
+  },
+  {
+    "id": "doc-ledger-08",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "门岗存根台账 第08册"
+  },
+  {
+    "id": "doc-ledger-09",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "门岗存根台账 第09册"
+  },
+  {
+    "id": "doc-ledger-10",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "门岗存根台账 第10册"
+  },
+  {
+    "id": "doc-ledger-11",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "门岗存根台账 第11册"
+  },
+  {
+    "id": "doc-ledger-12",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "门岗存根台账 第12册"
+  },
+  {
+    "id": "doc-ledger-13",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "门岗存根台账 第13册"
+  },
+  {
+    "id": "doc-ledger-14",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "门岗存根台账 第14册"
+  },
+  {
+    "id": "doc-ledger-15",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "门岗存根台账 第15册"
+  },
+  {
+    "id": "doc-ledger-16",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "门岗存根台账 第16册"
+  },
+  {
+    "id": "doc-ledger-17",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "门岗存根台账 第17册"
+  },
+  {
+    "id": "doc-ledger-18",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "门岗存根台账 第18册"
+  },
+  {
+    "id": "doc-ledger-19",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "门岗存根台账 第19册"
+  },
+  {
+    "id": "doc-ledger-20",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "门岗存根台账 第20册"
+  },
+  {
+    "id": "doc-ledger-21",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "门岗存根台账 第21册"
+  },
+  {
+    "id": "doc-ledger-22",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "门岗存根台账 第22册"
+  },
+  {
+    "id": "doc-ledger-23",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "门岗存根台账 第23册"
+  },
+  {
+    "id": "doc-ledger-24",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "门岗存根台账 第24册"
+  },
+  {
+    "id": "doc-dup-a",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "重复样例 甲"
+  },
+  {
+    "id": "doc-dup-b",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "重复样例 乙"
+  },
+  {
+    "id": "doc-kw-only",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "关键词命中样例"
+  },
+  {
+    "id": "doc-vec-only",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "语义近邻样例"
+  },
+  {
+    "id": "doc-archived",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "archived",
+    "title": "已下线样例"
+  },
+  {
+    "id": "doc-partial",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "部分切片失效样例"
+  },
+  {
+    "id": "doc-merge",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "相邻切片样例"
+  },
+  {
+    "id": "doc-gap",
+    "org_id": "org-demo-01",
+    "site_id": "site-demo-01",
+    "status": "active",
+    "title": "非相邻对照样例"
+  }
+]

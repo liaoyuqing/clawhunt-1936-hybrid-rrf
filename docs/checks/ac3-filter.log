@@ -1,0 +1,10 @@
+AC3 archived documents and inactive chunks never surface
+generated_at=2026-11-29T12:30:00+0800
+AC编号 | 状态项 | 期望值 | 实测值 | 证据文件
+AC3 | archived_document_absent | True | True | ac3-filter.log
+AC3 | archived_chunks_absent | 0 | 0 | ac3-filter.log
+AC3 | inactive_chunk_absent | True | True | ac3-filter.log
+AC3 | active_sibling_still_present | True | True | ac3-filter.log
+AC3 | revived_document_present_after_flip | True | True | ac3-filter.log
+AC3 | revived_chunk_present_after_flip | True | True | ac3-filter.log
+RESULT=PASS

@@ -1,0 +1,11 @@
+AC2 identical input yields an identical order
+generated_at=2026-11-29T12:30:00+0800
+AC编号 | 状态项 | 期望值 | 实测值 | 证据文件
+AC2 | runs_executed | 5 | 5 | ac2-determinism.log
+AC2 | identical_across_runs | True | True | ac2-determinism.log
+AC2 | candidate_count_identical_across_runs | True | True | ac2-determinism.log
+AC2 | candidates_per_run | 20 | 20 | ac2-determinism.log
+AC2 | tied_score_present | True | True | ac2-determinism.log
+AC2 | tie_broken_by_chunk_id | True | True | ac2-determinism.log
+AC2 | sort_key | (-rrf_score, chunk_id) | (-rrf_score, chunk_id) | ac2-determinism.log
+RESULT=PASS

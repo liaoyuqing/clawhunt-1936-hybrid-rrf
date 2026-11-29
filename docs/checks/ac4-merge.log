@@ -1,0 +1,13 @@
+AC4 adjacent chunks merge with a correct page range
+generated_at=2026-11-29T12:30:00+0800
+AC编号 | 状态项 | 期望值 | 实测值 | 证据文件
+AC4 | merged_from_length | 3 | 3 | ac4-merge.log
+AC4 | page_start | 2 | 2 | ac4-merge.log
+AC4 | page_end | 3 | 3 | ac4-merge.log
+AC4 | chunk_index_span | 3-5 | 3-5 | ac4-merge.log
+AC4 | merged_flag | True | True | ac4-merge.log
+AC4 | joined_text_parts | 3 | 3 | ac4-merge.log
+AC4 | gap_pair_not_merged | True | True | ac4-merge.log
+AC4 | gap_chunk_page_start | 5 | 5 | ac4-merge.log
+AC4 | gap_chunk_page_end | 7 | 7 | ac4-merge.log
+RESULT=PASS
